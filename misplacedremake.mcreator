@@ -37,7 +37,17 @@
   },
   "foldersRoot": {
     "name": "~",
-    "children": []
+    "children": [
+      {
+        "name": "Events",
+        "children": [
+          {
+            "name": "EventSystem",
+            "children": []
+          }
+        ]
+      }
+    ]
   },
   "workspaceSettings": {
     "modid": "misplacedremake",
