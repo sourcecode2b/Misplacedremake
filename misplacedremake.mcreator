@@ -1,0 +1,58 @@
+{
+  "mod_elements": [
+    {
+      "name": "Base",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "base",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/misplacedremake/blockstates/base.json",
+          "src/main/java/net/mcreator/misplacedremake/block/BaseBlock.java",
+          "src/main/resources/assets/misplacedremake/models/block/base.json",
+          "src/main/resources/data/misplacedremake/loot_tables/blocks/base.json",
+          "src/main/resources/assets/misplacedremake/models/item/base.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "block.misplacedremake.base": "Base"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/resources/META-INF/mods.toml",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/misplacedremake/MisplacedremakeMod.java",
+      "src/main/java/net/mcreator/misplacedremake/init/MisplacedremakeModBlocks.java",
+      "src/main/java/net/mcreator/misplacedremake/init/MisplacedremakeModItems.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "misplacedremake",
+    "modName": "MisplacedRemake",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "modElementsPackage": "net.mcreator.misplacedremake"
+  },
+  "mcreatorVersion": 202500228610
+}
